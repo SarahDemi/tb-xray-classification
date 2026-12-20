@@ -111,8 +111,9 @@ to hand a radiologist.
 
 ## Method
 
-- **Data.** 302 chest radiographs, 151 healthy / 151 TB, in class subfolders. A separate
-  100-image folder was supplied as a test set and is excluded for the reasons above.
+- **Data.** 302 chest radiographs, 151 healthy / 151 TB, in class subfolders, from the
+  DataCamp competition *# Detecting Tuberculosis in Chest X-rays*. A separate 100-image folder was supplied
+  as a test set and is excluded for the reasons above.
 - **Validation.** 5-fold stratified cross-validation, one split object shared by all three
   models so they see identical folds.
 - **Custom CNN.** Four conv blocks (32→64→128→256) with batch norm, global average pooling,
